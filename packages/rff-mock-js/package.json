@@ -30,7 +30,7 @@
     "vitest": { "optional": true }
   },
   "devDependencies": {
-    "typescript": "^5.0.0",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.0"
   }
 }
